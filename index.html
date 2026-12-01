@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akakiy Kurolesov – CV</title>
+  <meta name="description" content="Akakiy Kurolesovi CV: UX/UI disainer, Tallinn.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigatsioon -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="#avaleht">
+        <span class="logo__mark">AK</span>
+        <span class="logo__name">Akakiy Kurolesov</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="nav__toggle">
+      <label for="menu-toggle" class="burger" aria-label="Ava menüü">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="menu" aria-label="Peamenüü">
+        <a href="#avaleht">Avaleht</a>
+        <a href="#kogemus">Kogemus</a>
+        <a href="#haridus">Haridus</a>
+        <a href="#oskused">Oskused</a>
+        <a href="#kontakt" class="btn btn--secondary">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="avaleht">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="tag">UX/UI disainer · Tallinn</span>
+          <h1>Tere, mina olen Akakiy Kurolesov</h1>
+          <p class="hero__lead">Kujundan lihtsaid ja kasutajasõbralikke digitoodeid ning sound design. Üle 7 aasta kogemust veebi- ja mobiililiideste disainimisel ning kasutajauuringutes.</p>
+          <div class="hero__buttons">
+            <a href="#" class="btn btn--primary">Lae alla CV</a>
+            <a href="#kontakt" class="btn btn--secondary">Võta ühendust</a>
+          </div>
+        </div>
+
+        <div class="photo" role="img" aria-label="Foto kohatäide">
+          <img src="images/icon-image.svg" alt="" width="100" height="75">
+        </div>
+      </div>
+    </section>
+
+    <!-- Töökogemus -->
+    <section class="section" id="kogemus">
+      <div class="container">
+        <h2>Töökogemus</h2>
+        <div class="list">
+          <article class="card">
+            <p class="card__date">2025 – praegu</p>
+            <h3>Sound designer ja web designer</h3>
+            <p class="card__place">InGame OÜ · Tallinn</p>
+            <p class="card__text">Kujundan ja uuendan firma veebilehe ja sisesüsteeme. Tegelen samas firmas ka helidisainiga.</p>
+          </article>
+          <article class="card">
+            <p class="card__date">2024-2025</p>
+            <h3>Klienditeenindaja</h3>
+            <p class="card__place">Hesburger AS · Tallinn</p>
+            <p class="card__text">Teenindasin kliente ning võtsin vastu tellimusi nii päeva- kui ka öistel vahetustel.</p>
+          </article>
+          <article class="card">
+            <p class="card__date">2026-xx</p>
+            <h3>Veebidisaini praktikant</h3>
+            <p class="card__place">Loovstuudio Pixel · Tallinn</p>
+            <p class="card__text">Abistasin veebilehtede kujundamisel, ettevalmistasin graafilisi materjale ja õppisin meeskonnatöö põhitõdesid.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Haridus -->
+    <section class="section section--white" id="haridus">
+      <div class="container">
+        <h2>Haridus</h2>
+        <div class="grid-2">
+          <article class="card card--beige">
+            <p class="card__date">2026-20xx</p>
+            <h3>Rakenduskõrgharidus Masinaehituse alas</h3>
+            <p class="card__place">Tallinna Tehnikakõrgkool</p>
+          </article>
+          <article class="card card--beige">
+            <p class="card__date">2014-2026</p>
+            <h3>Põhikool+gümnaasium</h3>
+            <p class="card__place">Loo keskkool</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Oskused ja keeled -->
+    <section class="section" id="oskused">
+      <div class="container">
+        <h2>Oskused ja keeled</h2>
+        <div class="grid-2 grid-2--top">
+          <div class="card card--skills">
+            <h3 class="card__title">Oskused</h3>
+            <ul class="chips">
+              <li>Figma</li>
+              <li>Prototüüpimine</li>
+              <li>Kasutajauuringud</li>
+              <li>Disainisüsteemid</li>
+              <li>Wireframe’id</li>
+              <li>HTML &amp; CSS</li>
+              <li>Kasutatavuse testimine</li>
+              <li>Meeskonnatöö</li>
+            </ul>
+          </div>
+
+          <div class="card card--skills">
+            <h3 class="card__title">Keeled</h3>
+            <ul class="langs">
+              <li><span>Eesti keel</span><span class="level">Emakeel</span></li>
+              <li><span>Inglise keel</span><span class="level">C1</span></li>
+              <li><span>Vene keel</span><span class="level">B1</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section class="contact" id="kontakt">
+      <div class="container contact__inner">
+        <div class="contact__text">
+          <h2>Teeme koostööd?</h2>
+          <p>Kui sul on projekt või tööpakkumine, kirjuta mulle – vastan tavaliselt ühe tööpäeva jooksul.</p>
+        </div>
+
+        <dl class="contact__details">
+          <div>
+            <dt>E-post</dt>
+            <dd><a href="mailto:akakiy.kurolesov@example.com">akakiy.kurolesov@example.com</a></dd>
+          </div>
+          <div>
+            <dt>Telefon</dt>
+            <dd><a href="tel:+37255555555">+372 5555 5555</a></dd>
+          </div>
+          <div>
+            <dt>Asukoht</dt>
+            <dd>Tallinn, Eesti</dd>
+          </div>
+          <div>
+            <dt>LinkedIn</dt>
+            <dd><a href="https://www.linkedin.com/in/akakiykurolesov" target="_blank" rel="noopener">linkedin.com/in/akakiykurolesov</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Akakiy Kurolesov</p>
+  </footer>
+
+</body>
+</html>

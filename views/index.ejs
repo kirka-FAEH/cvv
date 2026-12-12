@@ -1,1 +1,167 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= cv.nimi %> <%= cv.perekonnanimi %> – CV</title>
+  <meta name="description" content="<%= cv.nimi %> <%= cv.perekonnanimi %> CV: <%= cv.amet %>, <%= cv.asukoht %>.">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/carousel.css">
+  <script src="/carousel.js" defer></script>
+</head>
+<body>
+
+  <!-- Navigatsioon -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="#avaleht">
+        <span class="logo__mark"><%= cv.nimi[0] %><%= cv.perekonnanimi[0] %></span>
+        <span class="logo__name"><%= cv.nimi %> <%= cv.perekonnanimi %></span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="nav__toggle">
+      <label for="menu-toggle" class="burger" aria-label="Ava menüü">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="menu" aria-label="Peamenüü">
+        <a href="#avaleht">Avaleht</a>
+        <a href="#kogemus">Kogemus</a>
+        <a href="#haridus">Haridus</a>
+        <a href="#oskused">Oskused</a>
+        <a href="#kontakt" class="btn btn--secondary">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="avaleht">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="tag"><%= cv.amet %> · <%= cv.asukoht.split(',')[0] %></span>
+          <h1>Tere, mina olen <%= cv.nimi %> <%= cv.perekonnanimi %></h1>
+          <p class="hero__lead"><%= cv.tutvustus %></p>
+          <div class="hero__buttons">
+            <a href="#" class="btn btn--primary">Lae alla CV</a>
+            <a href="#kontakt" class="btn btn--secondary">Võta ühendust</a>
+          </div>
+        </div>
+
+        <div class="photo">
+          <div class="carousel">
+            <button class="carousel__btn" type="button" aria-label="Vaheta pilti">
+              <img class="carousel__img" src="/images/koer.jpg" alt="Valge koer lipsuga" style="object-position:50% 50%">
+              <img class="carousel__img" src="/images/kass-maakera.jpg" alt="Kass istub Maa peal kosmoses" style="object-position:50% 40%">
+              <img class="carousel__img" src="/images/lumeleopard.jpg" alt="Lumeleopard lumesajus" style="object-position:72% 50%">
+            </button>
+            <div class="carousel__dots" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Töökogemus -->
+    <section class="section" id="kogemus">
+      <div class="container">
+        <h2>Töökogemus</h2>
+        <div class="list">
+          <% cv.kogemus.forEach(function(k) { %>
+          <article class="card">
+            <p class="card__date"><%= k.periood %></p>
+            <h3><%= k.ametikoht %></h3>
+            <p class="card__place"><%= k.ettevote %></p>
+            <p class="card__text"><%= k.kirjeldus %></p>
+          </article>
+          <% }); %>
+        </div>
+      </div>
+    </section>
+
+    <!-- Haridus -->
+    <section class="section section--white" id="haridus">
+      <div class="container">
+        <h2>Haridus</h2>
+        <div class="grid-2">
+          <% cv.haridus.forEach(function(h) { %>
+          <article class="card card--beige">
+            <p class="card__date"><%= h.periood %></p>
+            <h3><%= h.eriala %></h3>
+            <p class="card__place"><%= h.kool %></p>
+          </article>
+          <% }); %>
+        </div>
+      </div>
+    </section>
+
+    <!-- Oskused ja keeled -->
+    <section class="section" id="oskused">
+      <div class="container">
+        <h2>Oskused ja keeled</h2>
+        <div class="grid-2 grid-2--top">
+          <div class="card card--skills">
+            <h3 class="card__title">Oskused</h3>
+            <ul class="chips">
+              <% cv.oskused.forEach(function(o) { %>
+              <li><%= o %></li>
+              <% }); %>
+            </ul>
+          </div>
+
+          <div class="card card--skills">
+            <h3 class="card__title">Keeled</h3>
+            <ul class="langs">
+              <% cv.keeled.forEach(function(k) { %>
+              <li><span><%= k.keel %></span><span class="level"><%= k.tase %></span></li>
+              <% }); %>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section class="contact" id="kontakt">
+      <div class="container contact__inner">
+        <div class="contact__text">
+          <h2>Teeme koostööd?</h2>
+          <p>Kui sul on projekt või tööpakkumine, kirjuta mulle – vastan tavaliselt ühe tööpäeva jooksul.</p>
+        </div>
+
+        <dl class="contact__details">
+          <div>
+            <dt>E-post</dt>
+            <dd><a href="mailto:<%= cv.email %>"><%= cv.email %></a></dd>
+          </div>
+          <div>
+            <dt>Telefon</dt>
+            <dd><a href="tel:<%= cv.telefon.replace(/\s/g, '') %>"><%= cv.telefon %></a></dd>
+          </div>
+          <div>
+            <dt>Vanus</dt>
+            <dd><%= cv.vanus %> aastat</dd>
+          </div>
+          <div>
+            <dt>Asukoht</dt>
+            <dd><%= cv.asukoht %></dd>
+          </div>
+          <div>
+            <dt>LinkedIn</dt>
+            <dd><a href="<%= cv.linkedin.url %>" target="_blank" rel="noopener"><%= cv.linkedin.tekst %></a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <%= aasta %> <%= cv.nimi %> <%= cv.perekonnanimi %></p>
+  </footer>
+
+</body>
+</html>

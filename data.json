@@ -1,0 +1,61 @@
+{
+  "nimi": "Akakiy",
+  "perekonnanimi": "Kurolesov",
+  "vanus": 25,
+  "email": "akakiy.kurolesov@example.com",
+  "telefon": "+372 5555 5555",
+  "asukoht": "Tallinn, Eesti",
+  "linkedin": {
+    "tekst": "linkedin.com/in/akakiykurolesov",
+    "url": "https://www.linkedin.com/in/akakiykurolesov"
+  },
+  "amet": "UX/UI disainer",
+  "tutvustus": "Kujundan lihtsaid ja kasutajasõbralikke digitoodeid ning sound design. Üle 7 aasta kogemust veebi- ja mobiililiideste disainimisel ning kasutajauuringutes.",
+  "kogemus": [
+    {
+      "periood": "2025 – praegu",
+      "ametikoht": "Sound designer ja web designer",
+      "ettevote": "InGame OÜ · Tallinn",
+      "kirjeldus": "Kujundan ja uuendan firma veebilehe ja sisesüsteeme. Tegelen samas firmas ka helidisainiga."
+    },
+    {
+      "periood": "2024-2025",
+      "ametikoht": "Klienditeenindaja",
+      "ettevote": "Hesburger AS · Tallinn",
+      "kirjeldus": "Teenindasin kliente ning võtsin vastu tellimusi nii päeva- kui ka öistel vahetustel."
+    },
+    {
+      "periood": "2026-xx",
+      "ametikoht": "Veebidisaini praktikant",
+      "ettevote": "Loovstuudio Pixel · Tallinn",
+      "kirjeldus": "Abistasin veebilehtede kujundamisel, ettevalmistasin graafilisi materjale ja õppisin meeskonnatöö põhitõdesid."
+    }
+  ],
+  "haridus": [
+    {
+      "periood": "2026-20xx",
+      "eriala": "Rakenduskõrgharidus Masinaehituse alas",
+      "kool": "Tallinna Tehnikakõrgkool"
+    },
+    {
+      "periood": "2014-2026",
+      "eriala": "Põhikool+gümnaasium",
+      "kool": "Loo keskkool"
+    }
+  ],
+  "oskused": [
+    "Figma",
+    "Prototüüpimine",
+    "Kasutajauuringud",
+    "Disainisüsteemid",
+    "Wireframe’id",
+    "HTML & CSS",
+    "Kasutatavuse testimine",
+    "Meeskonnatöö"
+  ],
+  "keeled": [
+    { "keel": "Eesti keel", "tase": "Emakeel" },
+    { "keel": "Inglise keel", "tase": "C1" },
+    { "keel": "Vene keel", "tase": "B1" }
+  ]
+}
